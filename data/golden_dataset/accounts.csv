@@ -1,0 +1,6 @@
+account_id,customer_id,account_type,balance,currency,status,opened_at
+ACC1001,CUST001,checking,1250.75,USD,active,2019-01-20
+ACC1002,CUST001,savings,10250.00,USD,active,2019-01-20
+ACC2001,CUST002,checking,45.20,USD,active,2021-07-01
+ACC3001,CUST003,checking,800000.00,USD,active,2019-09-10
+ACC4001,CUST004,checking,0.00,USD,closed,2024-02-01

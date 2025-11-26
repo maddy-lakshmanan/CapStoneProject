@@ -1,0 +1,5 @@
+customer_id,score,source,last_updated
+CUST001,720,TransUnion,2025-10-01
+CUST002,580,Equifax,2025-09-15
+CUST003,820,Experian,2025-11-01
+CUST004,640,TransUnion,2025-08-20

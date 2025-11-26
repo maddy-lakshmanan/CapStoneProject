@@ -1,0 +1,7 @@
+transaction_id,account_id,amount,currency,type,status,timestamp,merchant,description
+TXN0001,ACC1001,15.20,USD,debit,completed,2025-11-13T09:12:00Z,CoffeeShop,Latte purchase
+TXN0002,ACC1001,2500.00,USD,debit,completed,2025-11-13T11:45:00Z,ElectroGoods,TV purchase
+TXN0003,ACC2001,1200.00,USD,debit,declined,2025-11-13T12:03:00Z,CarDealer,Attempted payment
+TXN0004,ACC3001,99999.99,USD,debit,completed,2025-11-13T12:10:00Z,PrivateSeller,High-value transfer
+TXN0005,ACC1002,50.00,USD,credit,completed,2025-11-12T16:20:00Z,Employer,Payroll
+TXN0006,ACC1001,500.00,USD,debit,pending,2025-11-14T02:30:00Z,Unknown,Possible fraudulent charge

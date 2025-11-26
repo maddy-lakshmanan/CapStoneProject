@@ -1,0 +1,6 @@
+card_id,account_id,customer_id,card_type,last_four,expiry_date,status,issued_date,limit
+CARD0001,ACC1001,CUST001,debit,1234,04/28,active,2021-05-01,null
+CARD0002,ACC1001,CUST001,credit,5678,12/27,active,2022-12-15,5000
+CARD0003,ACC2001,CUST002,debit,9012,08/26,active,2023-08-10,null
+CARD0004,ACC3001,CUST003,credit,3456,03/29,active,2024-03-01,50000
+CARD0005,ACC1001,CUST001,credit,7890,06/25,locked,2020-06-01,3000

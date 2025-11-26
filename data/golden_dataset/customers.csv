@@ -1,0 +1,5 @@
+customer_id,name,email,phone,dob,address,created_at
+CUST001,Jane Doe,jane.doe@example.com,+15551234567,1985-07-12,"123 Maple St, Springfield, IL",2020-01-15
+CUST002,John Smith,john.smith@example.com,+15557654321,1990-03-02,"456 Oak Ave, Metropolis, NY",2021-06-30
+CUST003,Alice Nguyen,alice.nguyen@example.com,+15559877654,1978-11-22,"789 Pine Rd, Smalltown, CA",2019-09-05
+CUST004,Bob Patel,bob.patel@example.com,+15558765432,1995-02-10,"321 Cedar Blvd, Lakeview, WA",2024-02-01

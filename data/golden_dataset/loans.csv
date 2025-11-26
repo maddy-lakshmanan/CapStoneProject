@@ -1,0 +1,5 @@
+loan_id,customer_id,amount,currency,term_months,interest_rate,status,created_at,funded_date
+LOAN0001,CUST001,50000,USD,60,4.5,approved,2023-03-15,2023-04-01
+LOAN0002,CUST002,15000,USD,36,6.2,pending,2025-11-01,null
+LOAN0003,CUST003,250000,USD,180,3.8,funded,2024-06-20,2024-07-15
+LOAN0004,CUST004,5000,USD,12,7.5,rejected,2025-02-10,null
